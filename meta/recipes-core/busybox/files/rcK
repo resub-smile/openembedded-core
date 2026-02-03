@@ -1,9 +1,9 @@
 #!/bin/sh
 
-# Stop all init scripts in /etc/rc6.d
+# Stop all init scripts in /etc/rcK.d and /etc/rc6.d
 # executing them in numerical order.
 #
-for i in /etc/rc6.d/K??*; do
+for i in /etc/rcK.d/K??* /etc/rc6.d/K??*; do
 
      # Ignore dangling symlinks (if any).
      [ ! -f "$i" ] && continue
